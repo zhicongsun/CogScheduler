@@ -1,0 +1,8 @@
+{
+ "suggest_priority_locations": [
+  "[4, 7, 9, 1]"
+ ],
+ "suggest_extra_fire_beta": [
+  "{\n  \"chosen_event_index\": 1,\n  \"beta_llm\": 1.0,\n  \"event_scores\": [\n    {\n      \"index\": 0,\n      \"risk\": 0.9,\n      \"top_reasons\": [\n        \"dist_to_zone_boundary_chebyshev=2 (very_close)\",\n        \"safety_zones[*].weight=1.5 (zone_name=substation matched)\",\n        \"fire size=3\"\n      ]\n    },\n    {\n      \"index\": 1,\n      \"risk\": 0.95,\n      \"top_reasons\": [\n        \"dist_to_zone_boundary_chebyshev=2 (very_close)\",\n        \"safety_zones[*].weight=1.5 (zone_name=substation matched)\",\n        \"fire size=5\"\n      ]\n    }\n  ],\n  \"risk_factors\": [\n    \"Safety-zone boundary threat (PRIMARY)\",\n    \"Safety-zone importance\",\n    \"Fire patch size\"\n  ],\n  \"confidence\": 0.95\n}"
+ ]
+}

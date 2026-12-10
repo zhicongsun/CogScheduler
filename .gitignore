@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+results/
+simulations/output/
+simulations/configs/llm_api_configs.yaml

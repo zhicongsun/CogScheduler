@@ -1,0 +1,11 @@
+{
+ "suggest_priority_locations": [
+  "[1, 2, 5, 9]",
+  "[1, 5, 6, 9]",
+  "[1, 9, 5, 6]"
+ ],
+ "suggest_extra_fire_beta": [
+  "{\n  \"chosen_event_index\": 0,\n  \"beta_llm\": 0.9,\n  \"event_scores\": [\n    {\n      \"index\": 0,\n      \"risk\": 0.85,\n      \"top_reasons\": [\n        \"dist_to_zone_boundary_chebyshev=3\",\n        \"safety_zones[*].weight=1.5 (zone_name=substation matched)\",\n        \"wind_rel_threat_relation=downwind_close_off_path\"\n      ]\n    }\n  ],\n  \"risk_factors\": [\n    \"Safety-zone boundary threat\",\n    \"Safety-zone importance\",\n    \"Wind-driven threat\",\n    \"Reachability\",\n    \"Fire patch size\"\n  ],\n  \"confidence\": 0.8\n}",
+  "{\n  \"chosen_event_index\": 0,\n  \"beta_llm\": 0.9,\n  \"event_scores\": [\n    {\n      \"index\": 0,\n      \"risk\": 0.9,\n      \"top_reasons\": [\n        \"dist_to_zone_boundary_chebyshev=3\",\n        \"safety_zones[*].weight=1.5 (zone_name=substation matched)\",\n        \"wind_rel_threat_relation=downwind_close_off_path\",\n        \"size=3\"\n      ]\n    },\n    {\n      \"index\": 1,\n      \"risk\": 0.7,\n      \"top_reasons\": [\n        \"dist_to_zone_boundary_chebyshev=3\",\n        \"safety_zones[*].weight=1.5 (zone_name=substation matched)\",\n        \"wind_rel_threat_relation=crosswind_close_off_path\",\n        \"size=7\"\n      ]\n    }\n  ],\n  \"risk_factors\": [\n    \"Safety-zone boundary threat\",\n    \"Safety-zone importance\",\n    \"Wind-driven threat\",\n    \"Reachability\",\n    \"Fire patch size\"\n  ],\n  \"confidence\": 0.85\n}"
+ ]
+}

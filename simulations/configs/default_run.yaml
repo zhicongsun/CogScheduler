@@ -1,0 +1,106 @@
+strategy: confentropy
+
+verbose: False
+seed: 11
+
+env: 1
+dimension: 50
+fire_size: 5
+fire_num: 1
+update_interval: 3
+update_minutes: 40
+ros_cv: 0.5
+delta_beta: 0.8
+total_iterations: 100
+alpha: 0.2763
+beta: 0.90483
+
+num_robot: 14
+horizon: 2
+communication: 1
+image_size: 3
+suppress_size: 1
+uncertainty: yes
+suppress: yes
+control_rate: 10.0
+sensing_rate: 20.0
+measure_correct: 0.95
+threshold: 1e-100
+weight: 0.5
+capacity: 16
+initial_fire_center: [15, 24]
+
+extra_fire_enable: True
+expert_extra_fire_event_index: 0
+extra_fire_event:
+  - '{"step":25,"center":[36,20],"size":3}'
+  - '{"step":40,"center":[36,28],"size":7}'
+
+safety_zone_enable: null
+safety_zones:
+  - name: "substation"
+    weight: 1.5
+    min_row_col: [25, 20]
+    max_row_col: [33, 28]
+    color: "black"
+    lw: 1.0
+
+wind_enable: true
+wind_speed: 0.8
+wind_dir_deg: 315.0
+wind_k: 0.6
+
+visualize: True
+visualization_mode: 3d
+show_visualization: false
+save_animation: True
+animation_filename: wildfire_simulation.gif
+save_dir: './simulations/output/'
+gif_results_save: true
+export_figures_pdf: false
+export_figures_pdf_steps: [0, 2, 19]
+export_figures_pdf_dpi: 300
+export_figures_pdf_pad_inches: 0.08
+
+expert_llm: true
+expert_llm_trigger: 27
+llm_model: openai/gpt-4
+llm_temperature: 0.1
+llm_max_tokens: 800
+llm_api_key: null
+llm_api_base: null
+
+llm_trigger_mode: smart
+llm_trigger_min_step: 20
+llm_trigger_cooldown: 12
+llm_trigger_max_calls: 3
+llm_trigger_on_new_fire: true
+llm_trigger_zone_threat_dist: 8
+llm_trigger_on_release: true
+
+llm_stm_enable: true
+llm_feedback_enable: true
+
+zone_urgency_enable: true
+zone_urgency_sigma: 5
+zone_urgency_base_weight: 2
+zone_urgency_fire_gate: true
+
+llm_assign_ratio: 0.3
+llm_assign_timeout_steps: 30
+
+llm_debug: True
+llm_beta_enable: true
+llm_beta_max: 1.0
+llm_beta_sigma: 5.0
+llm_beta_gamma: 0.5
+llm_beta_score_mode: sustained_assign
+llm_beta_blend_mode: multiplicative
+llm_beta_dynamic_center: false
+llm_nav_by_scores: false
+
+llm_prompt_profile_priority: suggest_priority_locations_default
+llm_prompt_profile_beta: suggest_extra_fire_beta_short
+llm_ltm_profile_beta: ltm_beta_v1
+llm_user_payload_profile_beta: full
+llm_user_payload_ablation_config_beta: prompts/user_prompt_ablation_beta.yaml

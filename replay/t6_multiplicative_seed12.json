@@ -1,0 +1,8 @@
+{
+ "suggest_priority_locations": [
+  "[3, 2, 5, 14]"
+ ],
+ "suggest_extra_fire_beta": [
+  "{\n  \"chosen_event_index\": 1,\n  \"beta_llm\": 0.95,\n  \"event_scores\": [\n    {\n      \"index\": 0,\n      \"risk\": 0.85,\n      \"top_reasons\": [\n        \"dist_to_zone_boundary_chebyshev=2 (very_close to safety zone boundary)\",\n        \"safety_zones[*].weight=1.5 (zone_name=substation matched)\",\n        \"fire size=3 (moderate size)\"\n      ]\n    },\n    {\n      \"index\": 1,\n      \"risk\": 0.95,\n      \"top_reasons\": [\n        \"dist_to_zone_boundary_chebyshev=2 (very_close to safety zone boundary)\",\n        \"safety_zones[*].weight=1.5 (zone_name=substation matched)\",\n        \"fire size=5 (larger size compared to other events)\"\n      ]\n    }\n  ],\n  \"risk_factors\": [\n    \"Safety-zone boundary threat (PRIMARY): smaller dist_to_zone_boundary_chebyshev increases urgency.\",\n    \"Safety-zone importance: higher safety_zones[*].weight increases urgency.\",\n    \"Fire patch size: larger size increases urgency.\"\n  ],\n  \"confidence\": 0.9\n}"
+ ]
+}

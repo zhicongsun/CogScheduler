@@ -1,0 +1,2 @@
+llm_api_key: "YOUR_OPENAI_COMPATIBLE_KEY"
+llm_api_base: "https://api.openai.com/v1"

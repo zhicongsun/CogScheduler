@@ -1,0 +1,12 @@
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.2
+matplotlib==3.10.6
+seaborn==0.13.2
+pillow==11.3.0
+imageio==2.37.0
+networkx==3.4.2
+PyYAML==6.0.2
+ConfigArgParse==1.7.1
+tqdm==4.67.1
+openai==0.27.2

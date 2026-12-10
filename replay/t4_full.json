@@ -1,0 +1,8 @@
+{
+ "suggest_priority_locations": [
+  "[1, 2, 7, 8]"
+ ],
+ "suggest_extra_fire_beta": [
+  "{\"chosen_event_index\": 0, \"beta_llm\": 0.9, \"event_scores\": [{\"index\": 0, \"risk\": 0.9, \"top_reasons\": [\"dist_to_zone_boundary_chebyshev=3\", \"safety_zones[*].weight=1.5 (zone_name=substation matched)\", \"wind_rel_threat_relation=downwind_close_off_path\", \"size=3\"]}, {\"index\": 1, \"risk\": 0.7, \"top_reasons\": [\"dist_to_zone_boundary_chebyshev=3\", \"safety_zones[*].weight=1.5 (zone_name=substation matched)\", \"wind_rel_threat_relation=crosswind_close_off_path\", \"size=7\"]}], \"risk_factors\": [\"Safety-zone boundary threat\", \"Safety-zone importance\", \"Wind-driven threat\", \"Reachability\", \"Fire patch size\"], \"confidence\": 0.85}"
+ ]
+}

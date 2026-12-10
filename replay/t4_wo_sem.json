@@ -1,0 +1,8 @@
+{
+ "suggest_priority_locations": [
+  "[1, 2, 7, 8]"
+ ],
+ "suggest_extra_fire_beta": [
+  "{\"chosen_event_index\": 1, \"beta_llm\": 0.8, \"event_scores\": [{\"index\": 0, \"risk\": 0.6, \"top_reasons\": [\"Close to safety zone\", \"Strong downwind alignment\", \"Wind is blowing towards safety zone\"]}, {\"index\": 1, \"risk\": 0.8, \"top_reasons\": [\"Close to safety zone\", \"Large fire size\", \"Crosswind alignment\"]}], \"risk_factors\": [\"Proximity to safety zone\", \"Wind alignment\", \"Fire size\"], \"confidence\": 0.9}"
+ ]
+}

@@ -1,0 +1,66 @@
+id: user_prompt_ablation_beta_v1
+defaults:
+  payload:
+    include_top_keys:
+    - uav_status
+    - fire_semantics
+    - long_term_memory
+    - beta_max
+  priority_locations:
+    include_top_keys:
+    - extra_fire_center
+    - fire_statistics
+    - uav_status
+    - max_uavs
+    uav_item:
+      include_keys:
+      - id
+      - position
+      - suppressant_left
+      - suppressant_max
+  fire_semantics:
+    include_keys:
+    - grid_axes_convention
+    - wind_enable
+    - wind
+    - safety_zones
+    - candidate_fire_events_enriched
+    wind:
+      include_keys:
+      - windx
+      - windy
+      - wind_k
+      - wind_bearing_8
+      - wind_strength_level
+    safety_zones:
+      include_keys:
+      - name
+      - weight
+      - min_row_col
+      - max_row_col
+      - zone_center
+    event:
+      include_keys:
+      - step
+      - center
+      - size
+      - event_zone_relations
+      - min_dist_to_zone_boundary_chebyshev
+      - min_dist_to_zone_level
+    event_zone_relations:
+      include_keys:
+      - zone_name
+      - dist_to_zone_boundary_chebyshev
+      - zone_distance_level
+      - zone_bearing_8
+      - wind_rel_is_zone_downwind
+      - wind_rel_is_zone_upwind
+      - wind_rel_alignment_level
+      - wind_rel_angle_level
+      - wind_rel_threat_relation
+      - wind_rel_alignment_cos
+      - wind_rel_to_zone_angle_deg
+      - wind_rel_downwind_projection_cells
+      - wind_rel_crosswind_offset_cells
+profiles:
+  full: {}
