@@ -6,7 +6,7 @@
 
 <b>IEEE Transactions on Automation Science and Engineering (T-ASE), 2026</b>
 
-<a href="https://zhicongsun.github.io/">Zhicong Sun</a><sup>1,2</sup> &nbsp;·&nbsp; Jacqueline T. Y. Lo<sup>1*</sup> &nbsp;·&nbsp; Jinxing Hu<sup>3*</sup><br>
+<a href="https://zhicongsun.github.io/">Zhicong Sun</a><sup>1,2</sup> &nbsp;·&nbsp; <a href="https://github.com/zhicongsun/CogScheduler">Jacqueline T. Y. Lo</a><sup>1*</sup> &nbsp;·&nbsp; <a href="https://github.com/zhicongsun/CogScheduler">Jinxing Hu</a><sup>3*</sup><br>
 <sup>1</sup>The Hong Kong Polytechnic University &nbsp;·&nbsp; <sup>2</sup>DISC Lab, Nanyang Technological University &nbsp;·&nbsp; <sup>3</sup>Shenzhen Institutes of Advanced Technology, CAS
 
 <p><a href="https://zhicongsun.github.io/cogscheduler"><b>Project Page</b></a> &nbsp;·&nbsp; <b>Paper</b> (arXiv coming soon) &nbsp;·&nbsp; <b>Python 3.10+</b> &nbsp;·&nbsp; <a href="LICENSE"><b>MIT License</b></a></p>
