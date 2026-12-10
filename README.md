@@ -9,7 +9,7 @@
 <a href="https://zhicongsun.github.io/">Zhicong Sun</a><sup>1,2</sup> &nbsp;·&nbsp; <a href="https://github.com/zhicongsun/CogScheduler">Jacqueline T. Y. Lo</a><sup>1*</sup> &nbsp;·&nbsp; <a href="https://github.com/zhicongsun/CogScheduler">Jinxing Hu</a><sup>3*</sup><br>
 <sup>1</sup>The Hong Kong Polytechnic University &nbsp;·&nbsp; <sup>2</sup>DISC Lab, Nanyang Technological University &nbsp;·&nbsp; <sup>3</sup>Shenzhen Institutes of Advanced Technology, CAS
 
-<p><a href="https://zhicongsun.github.io/cogscheduler"><b>Project Page</b></a> &nbsp;·&nbsp; <b>Paper</b> (arXiv coming soon) &nbsp;·&nbsp; <b>Python 3.10+</b> &nbsp;·&nbsp; <a href="LICENSE"><b>MIT License</b></a></p>
+<p><a href="https://zhicongsun.github.io/cogscheduler"><b>Project Page</b></a> &nbsp;·&nbsp; <a href="https://zhicongsun.github.io/projects/cogscheduler/paper.pdf"><b>Paper</b></a> &nbsp;·&nbsp; <b>Python 3.10+</b> &nbsp;·&nbsp; <a href="LICENSE"><b>MIT License</b></a></p>
 
 </div>
 
@@ -199,7 +199,7 @@ Each run prints `FER`, `FCR`, `CFCR` and `CFER` at its end. A replay file holds 
 
 This repository is released under the MIT License, see [LICENSE](LICENSE).
 
-The paper has been accepted by *IEEE Transactions on Automation Science and Engineering* (T-ASE). A preprint has been submitted to arXiv and the link will be updated here upon publication; an interactive video walkthrough is available on the [Project Page](https://zhicongsun.github.io/cogscheduler). If you use this code, please cite:
+The paper has been accepted by *IEEE Transactions on Automation Science and Engineering* (T-ASE). The author-accepted manuscript is available [here (PDF)](https://zhicongsun.github.io/projects/cogscheduler/paper.pdf), and an interactive video walkthrough is available on the [Project Page](https://zhicongsun.github.io/cogscheduler). If you use this code, please cite:
 
 ```bibtex
 @article{sun2026cogscheduler,
