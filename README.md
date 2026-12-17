@@ -204,10 +204,12 @@ The paper has been accepted by *IEEE Transactions on Automation Science and Engi
 ```bibtex
 @article{sun2026cogscheduler,
   author={Sun, Zhicong and Lo, Jacqueline T. Y. and Hu, Jinxing},
-  title={CogScheduler: Agentic LLM-in-the-Loop Multi-UAV Scheduling for Critical Infrastructure Protection in Wildfires},
+  title={{CogScheduler}: Agentic {LLM}-in-the-Loop Multi-{UAV} Scheduling for Critical Infrastructure Protection in Wildfires},
   journal={IEEE Transactions on Automation Science and Engineering},
   year={2026},
-  note={Accepted}}
+  doi={10.1109/TASE.2026.3763671},
+  note={Early Access}
+}
 ```
 
 The simulator, the UAV and team models, and the scheduling backbone are derived from [SOScheduler](https://github.com/Goolo2/SOScheduler).
